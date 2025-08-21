@@ -1,4 +1,4 @@
-# APHINAT
+# APHINAT PHIMKHOTR
 👋 สวัสดีครับ
 ผมชื่อ อภินัทธ์ พิมพ์โคตร
 
