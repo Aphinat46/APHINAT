@@ -30,4 +30,9 @@
 • มีความรับผิดชอบและทำงานเป็นทีมได้ดี
 
 โปรเจคของฉัน
+
+ระบบยืมคืนอุปกรณ์กีฬาและจองพื้นที่กีฬา
 ([https://github.com/Aphinat46/Sports-equipment-lending-and-return.git])
+
+เกมสั่งRoboetเดินตามจำนวนช่องที่กรอก
+([https://github.com/Aphinat46/Robot.git])
